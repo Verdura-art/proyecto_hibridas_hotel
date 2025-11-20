@@ -1,0 +1,24 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Resultados</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="results-page ion-padding">
+  <div *ngIf="!rooms || rooms.length === 0" class="no-results">
+    <ion-icon name="search-outline" class="no-results-icon"></ion-icon>
+    <p>No se encontraron habitaciones.</p>
+  </div>
+
+  <ion-list *ngIf="rooms && rooms.length > 0" lines="full" class="rooms-list">
+    <ion-item button *ngFor="let room of rooms" (click)="openBooking(room)">
+      <ion-label class="room-info">
+        <h2>{{ room.name }}</h2>
+        <p>Precio: ${{ room.price }} - Huéspedes: {{ room.guests }}</p>
+      </ion-label>
+      <ion-button slot="end" fill="outline" size="small" (click)="openBooking(room); $event.stopPropagation()">
+        Reservar
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>

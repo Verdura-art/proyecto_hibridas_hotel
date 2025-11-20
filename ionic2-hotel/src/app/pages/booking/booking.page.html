@@ -1,0 +1,17 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Reservar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="!room">No hay habitación seleccionada.</div>
+
+  <div *ngIf="room">
+    <h2>{{ room.name }}</h2>
+    <p>Precio: ${{ room.price }}</p>
+    <p>Huéspedes: {{ room.guests }}</p>
+
+    <ion-button expand="block" (click)="reserve()">Confirmar reserva</ion-button>
+  </div>
+</ion-content>

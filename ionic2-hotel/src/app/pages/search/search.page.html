@@ -1,0 +1,38 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Buscar habitaciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <form (ngSubmit)="search()">
+    <ion-list>
+      <ion-item>
+        <ion-label position="floating">Huéspedes</ion-label>
+        <ion-input type="number" [(ngModel)]="form.guests" name="guests"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="floating">Precio mínimo</ion-label>
+        <ion-input type="number" [(ngModel)]="form.priceLower" name="priceLower"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="floating">Precio máximo</ion-label>
+        <ion-input type="number" [(ngModel)]="form.priceUpper" name="priceUpper"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label>Desde</ion-label>
+        <ion-datetime presentation="date" [(ngModel)]="form.from" name="from"></ion-datetime>
+      </ion-item>
+
+      <ion-item>
+        <ion-label>Hasta</ion-label>
+        <ion-datetime presentation="date" [(ngModel)]="form.to" name="to"></ion-datetime>
+      </ion-item>
+    </ion-list>
+
+    <ion-button expand="full" type="submit" color="primary">Buscar</ion-button>
+  </form>
+</ion-content>

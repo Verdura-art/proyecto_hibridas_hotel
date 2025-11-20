@@ -1,0 +1,22 @@
+<ion-app>
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Ionic Hotel (dev)</ion-title>
+      <ion-buttons slot="end">
+        <ion-button routerLink="/home">Home</ion-button>
+        <ion-button routerLink="/search">Buscar</ion-button>
+        <ion-button routerLink="/results">Resultados</ion-button>
+        <ion-button routerLink="/booking">Reservar</ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Aquí se renderizan las páginas -->
+  <ion-router-outlet></ion-router-outlet>
+
+  <ion-footer>
+    <ion-toolbar>
+      <ion-title size="small">Footer - Ionic Hotel</ion-title>
+    </ion-toolbar>
+  </ion-footer>
+</ion-app>
